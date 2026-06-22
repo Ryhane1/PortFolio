@@ -1,0 +1,389 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background: #fff;
+    transition: 0.3s;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    position: sticky;
+    top: 0;
+    background: #2c3e50;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: #fff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dark-btn, .menu-toggle {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* ===== ACCUEIL ===== */
+.accueil {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: #ecf0f1;
+}
+
+.avatar {
+    border-radius: 5%;
+    height: 350px;
+    border: 4px solid #3498db;
+    margin-bottom: 20px;
+}
+
+.accueil h1 {
+    font-size: 36px;
+}
+
+.accueil h2 {
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.accueil p {
+    max-width: 500px;
+    margin: 0 auto 25px;
+}
+
+/* ===== BOUTONS ===== */
+.btn {
+    display: inline-block;
+    background: #3498db;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+.btn-small {
+    display: inline-block;
+    background: #2c3e50;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.gris {
+    background: #f9f9f9;
+    max-width: 100%;
+}
+
+.titre {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* ===== À PROPOS ===== */
+.apropos-content {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.apropos-box {
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.apropos-box h3 {
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+/* ===== COMPÉTENCES ===== */
+.badges {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.badge {
+    display: inline-block;
+    background: #3498db;
+    color: #fff;
+    padding: 8px 18px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.skills {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.bar {
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    background: #3498db;
+    height: 12px;
+    border-radius: 10px;
+}
+
+/* ===== PROJETS ===== */
+.filtres {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filtre-btn {
+    background: #fff;
+    border: 1px solid #3498db;
+    color: #3498db;
+    padding: 8px 18px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtre-btn.active,
+.filtre-btn:hover {
+    background: #3498db;
+    color: #fff;
+}
+
+.projets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.projet-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.projet-card:hover {
+    transform: translateY(-5px);
+}
+
+.projet-card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.techs {
+    color: #3498db;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* ===== FORMULAIRE ===== */
+.form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.form input,
+.form textarea {
+    padding: 12px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-bottom: 10px;
+    min-height: 15px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== BOUTON TOP ===== */
+.top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+    background: #1a1a1a;
+    color: #eee;
+}
+
+body.dark .accueil,
+body.dark .gris {
+    background: #2a2a2a;
+}
+
+body.dark .apropos-box,
+body.dark .projet-card {
+    background: #333;
+    color: #eee;
+}
+
+body.dark .titre,
+body.dark .accueil h1,
+body.dark .projet-card h3 {
+    color: #fff;
+}
+
+body.dark .form input,
+body.dark .form textarea {
+    background: #333;
+    color: #eee;
+    border-color: #555;
+}
+
+/* ===== ANIMATIONS ===== */
+.section {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #2c3e50;
+        text-align: center;
+        gap: 0;
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 15px 0;
+        border-top: 1px solid #444;
+    }
+
+    .apropos-content {
+        flex-direction: column;
+    }
+}
